@@ -1,0 +1,9 @@
+from flask import Flask
+
+def create_app():
+    app = Flask(__name__)
+
+    from .routes import user_routes
+    app.register_blueprint(user_routes)
+
+    return app
